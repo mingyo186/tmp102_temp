@@ -1,0 +1,20 @@
+tmp102_temp_node:
+  ros__parameters:
+    # ── Fake Mode ──────────────────────────────────────
+    fake_mode: true             # true: random data, false: real I2C
+
+    # ── I2C Settings ────────────────────────────────────
+    i2c_bus: 1                  # /dev/i2c-1
+    device_address: 0x48        # ADD0=GND (0x48/0x49/0x4A/0x4B)
+
+    # ── Publish Rate ────────────────────────────────────
+    publish_rate: 4.0           # Hz (TMP102 default conversion rate: 4 Hz)
+
+    # ── TF Frame ────────────────────────────────────────
+    frame_id: "tmp102_link"
+
+    # ── Extended Mode ──────────────────────────────────
+    extended_mode: false        # false: 12-bit (-40~125C), true: 13-bit (-40~150C)
+
+    # ── Variance ────────────────────────────────────────
+    temperature_variance: 0.0    # 0 = unknown
